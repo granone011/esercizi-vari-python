@@ -14,7 +14,7 @@ Claude spiega gli argomenti e rivede il codice, che scrivo personalmente.
 ## Esercizi
 
 -pulizia_dati_pdnp: esercizio sulla pulizia e l'analisi dei dati con il dataset taxis di Seaborn, in cui gestisco i valori mancanti, escludo le corse incoerenti, creo nuove colonne e studio corse e mance con tabelle pivot e grafici.\
--Esercizio_py_casecalifornia: esercizio sulla regressione lineare in cui stimo il valore delle case, confrontando un modello basato solo sul reddito con uno che usa tutte le variabili. I dati sono in california_housing_train.csv, incluso nei file di esempio di Colab.\
+-Esercizio_py_casecalifornia: esercizio sulla regressione lineare in cui stimo il valore delle case, confrontando un modello basato solo sul reddito con uno che usa tutte le variabili. I dati sono in california_housing_train.csv, incluso nei file di esempio di Colab.
 
 ## Come eseguirlo
 
